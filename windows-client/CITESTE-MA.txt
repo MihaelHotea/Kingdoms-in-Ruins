@@ -1,0 +1,37 @@
+KINGDOMS IN RUINS - cum joci
+============================
+
+1. Dezarhiveaza zip-ul (click dreapta -> Extract All) oriunde vrei, de ex. pe Desktop.
+
+2. Dublu-click pe "Joaca Kingdoms in Ruins.bat".
+
+3. Scrie-ti numele si apasa "Connect". Atat.
+   Jocul gaseste singur serverul, daca esti in aceeasi retea Wi-Fi
+   ca laptopul cu serverul.
+
+Daca scrie ca nu gaseste serverul
+---------------------------------
+- Laptopul cu serverul are o fereastra neagra deschisa in care scrie
+  "they type this IP:" si un numar (de ex. 172.30.248.51).
+  Scrie numarul acela in a doua casuta ("Server IP") si apasa iar "Connect".
+- Daca tot nu merge: Wi-Fi-ul facultatii blocheaza des legatura dintre laptopuri.
+  Conectati amandoua laptopurile la hotspotul unui telefon si incercati din nou.
+
+Cum se joaca (pe scurt)
+-----------------------
+- Distrugere totala: daca ii distrugi castelul celuilalt, tot regatul lui
+  cade: toate unitatile si cladirile lui dispar si tot pamantul lui
+  devine al tau. Pe cardul fiecarui jucator vezi viata castelului (12).
+- Fiecare regat porneste cu o armata de 3 (2 soldati si un arcas).
+- In fiecare tura TOATE unitatile tale pot sa mute si sa atace, gratis.
+- Mai ai 3 "ordine" pe tura (monedele de sus) pentru: recrutat unitati,
+  construit si luat pamant ("Claim land").
+- Ai cel mult 40 de secunde pe tura; cand expira timpul,
+  tura trece singura la celalalt. Un meci dureaza cam 7 runde.
+- Click pe scutul tau, apoi pe o provincie luminata = mutare.
+- Click pe scutul tau, apoi pe o provincie rosie = atac.
+- "End turn" = e randul celuilalt. Click dreapta = anulezi.
+- "Forward »" = sari la final: calculatorul joaca repede ambele regate
+  pana castiga cineva.
+- Mai castigi daca tii toate cele 4 ruine, sau cu scorul mai mare
+  dupa 10 runde.

@@ -1,0 +1,38 @@
+KINGDOMS IN RUINS
+
+Unzip the archive (right-click -> Extract All) anywhere you want, e.g., on the Desktop.
+
+Double-click on "Joaca Kingdoms in Ruins.bat".
+
+Type your name and click "Connect". That's it.
+The game automatically finds the server if you are on the same Wi-Fi network as the laptop running the server.
+
+If it says it can't find the server
+
+The laptop running the server has a black window open that says "they type this IP:" followed by a number (e.g., 172.30.248.51).
+Type that number into the second box ("Server IP") and click "Connect" again.
+
+If it still doesn't work: university Wi-Fi often blocks connections between laptops.
+Connect both laptops to a phone's hotspot and try again.
+
+How to play (in short)
+
+Total destruction: if you destroy the other player's castle, their entire kingdom falls: all their units and buildings disappear, and all their land becomes yours. You can see the castle's health (12) on each player's card.
+
+Each kingdom starts with an army of 3 (2 soldiers and an archer).
+
+Each turn, ALL of your units can move and attack for free.
+
+You also have 3 "orders" per turn (the coins at the top) for: recruiting units, building, and claiming land ("Claim land").
+
+You have at most 40 seconds per turn; when time runs out, the turn automatically passes to the other player. A match lasts about 7 rounds.
+
+Click on your shield, then on a highlighted province = move.
+
+Click on your shield, then on a red province = attack.
+
+"End turn" = it's the other player's turn. Right-click = cancel.
+
+"Forward »" = skip to the end: the computer quickly plays both kingdoms until someone wins.
+
+You also win if you hold all 4 ruins, or by having the higher score after 10 rounds.

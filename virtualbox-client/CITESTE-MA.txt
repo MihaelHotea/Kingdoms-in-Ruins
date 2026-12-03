@@ -1,0 +1,44 @@
+KINGDOMS IN RUINS - clientii in Ubuntu din VirtualBox
+=====================================================
+
+Serverul ruleaza pe Windows, clientii in masina virtuala UBUNTU din VirtualBox.
+
+1. Pe Windows porneste serverul si lasa-i terminalul deschis:
+      cd "D:\Facultate\Anul 2\Computer networks\proiect\kingdoms-in-ruins\server"
+      py server.py
+
+2. Porneste masina UBUNTU in VirtualBox. In unitatea ei CD este pus deja
+   CD-ul "KINGDOMS" cu fisierele jocului. Il vezi in Files (Fisiere), in stanga;
+   daca nu e deschis, da click pe el o data.
+   Daca nu apare deloc: in fereastra VirtualBox, meniul Devices -> Optical Drives
+   -> Choose a disk file -> KingdomsInRuins-Ubuntu.iso (din folderul virtualbox-client).
+
+3. In Ubuntu deschide un Terminal (Ctrl+Alt+T) si scrie, o singura data:
+      bash /media/$USER/KINGDOMS/install.sh
+   Copiaza jocul in ~/kingdoms-in-ruins, instaleaza gcc si GTK 3 daca lipsesc
+   (iti cere parola de Ubuntu) si compileaza client.c.
+
+4. Cate un terminal pentru fiecare jucator. In primul:
+      cd ~/kingdoms-in-ruins
+      ./client Alice
+   In al doilea:
+      cd ~/kingdoms-in-ruins
+      ./client Bob
+   Fiecare client ramane pornit in terminalul lui, scrie acolo tot ce se
+   intampla in joc si se opreste cu Ctrl+C.
+
+Daca nu gaseste serverul
+------------------------
+- Clientul cauta singur serverul in retea. Daca nu il gaseste, terminalul
+  serverului de pe Windows scrie "they type this IP:" si un numar.
+  Porneste clientul cu numarul acela, de exemplu:
+      ./client Alice 10.114.192.105
+- Masina e pusa pe "Bridged Adapter" (Wi-Fi). Daca reteaua Wi-Fi nu ii da
+  adresa, opreste masina si schimba in VirtualBox:
+  Settings -> Network -> Adapter 1 -> Attached to: NAT.
+  Cu NAT clientul gaseste singur serverul de pe Windows.
+
+Dupa ce schimbi client.c
+------------------------
+   cd ~/kingdoms-in-ruins
+   gcc client.c -o client $(pkg-config --cflags --libs gtk+-3.0) -lm
