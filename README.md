@@ -4,7 +4,9 @@ A turn-based strategy game for 2 players over TCP. Two rival kingdoms fight for 
 
 - **Server:** Python 3 (`server/server.py`) on Windows, one thread per client (based on the lab template).
 - **Client:** C with a GTK window (`client/client.c`) on Ubuntu.
+A turn-based strategy game for 2 players over TCP. Two rival kingdoms fight for an island: they gather resources, expand their land, build, and attack.
 
+![Kingdoms in Ruins Gameplay](./assets/Screenshot From 2026-12-03 17-52-26.png)
 ## How to run: server on Windows, clients on Ubuntu
 
 **1. Windows: start the server** (PowerShell or cmd), or double-click `server\start_server.bat`
