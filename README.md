@@ -6,7 +6,7 @@ A turn-based strategy game for 2 players over TCP. Two rival kingdoms fight for 
 - **Client:** C with a GTK window (`client/client.c`) on Ubuntu.
 A turn-based strategy game for 2 players over TCP. Two rival kingdoms fight for an island: they gather resources, expand their land, build, and attack.
 
-![Kingdoms in Ruins Gameplay](./assets/Screenshot From 2026-12-03 17-52-26.png)
+![Kingdoms in Ruins Gameplay](<assets/Screenshot From 2026-12-03 17-52-26.png>)
 ## How to run: server on Windows, clients on Ubuntu
 
 **1. Windows: start the server** (PowerShell or cmd), or double-click `server\start_server.bat`
@@ -17,6 +17,8 @@ py server.py
 Use `py`, not `python`. On this laptop, `python` opens a broken Microsoft Store shortcut.
 
 Keep the server's terminal open and watch it. It shows the whole game as it happens:
+![Feedback in Terminal](<assets/Screenshot 2026-12-03 181918.png>)
+
 ```
 ===== Round 1 of 10: Alice's turn (Blue) =====
 Alice's turn (round 1). Income: +3 gold, +2 wood, +6 food, the army ate 3 food.
@@ -53,6 +55,7 @@ Terminal 3 (`cd` into the same folder first):
 ```
 ./client Bob
 ```
+![The lobby](<assets/Screenshot From 2026-12-03 17-45-33.png>)
 Each command opens a game window and **keeps running in its terminal**, which shows everything that happens: the connection, turns, battles, chat and the winner. Stop it with **Ctrl+C** in the terminal, or by closing the window. Either way the client tells the server it is leaving. The first player to connect is **Blue** and plays first. The second is **Red**.
 
 With the "Server IP" box empty, the client first tries `127.0.0.1`. If no server answers there, it asks the network with a UDP broadcast, which finds the Windows server from WSL. You can also type the IP, or run `./client Alice 172.18.48.1`. When a game ends, the server opens a new lobby: press **Play again** in both windows.
